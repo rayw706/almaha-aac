@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-06-29T02:44:16.909048",
+  "scenarios": [
+    {
+      "name": "Hungry child",
+      "symbols": [
+        "food",
+        "water"
+      ],
+      "language": "en",
+      "generated": "I want food and water.",
+      "direction": "ltr",
+      "speech": "warning",
+      "status": "passed"
+    },
+    {
+      "name": "Needing help",
+      "symbols": [
+        "help"
+      ],
+      "language": "en",
+      "generated": "I need help.",
+      "direction": "ltr",
+      "speech": "warning",
+      "status": "passed"
+    },
+    {
+      "name": "Pain and comfort",
+      "symbols": [
+        "pain"
+      ],
+      "language": "ar",
+      "generated": "أشعر بالألم.",
+      "direction": "rtl",
+      "speech": "warning",
+      "status": "passed"
+    },
+    {
+      "name": "Going outside",
+      "symbols": [
+        "outside"
+      ],
+      "language": "en",
+      "generated": "I want to go outside.",
+      "direction": "ltr",
+      "speech": "warning",
+      "status": "passed"
+    },
+    {
+      "name": "Happy playtime",
+      "symbols": [
+        "happy",
+        "play"
+      ],
+      "language": "ar",
+      "generated": "أنا سعيد الآن.",
+      "direction": "rtl",
+      "speech": "warning",
+      "status": "passed"
+    }
+  ],
+  "summary": {
+    "total": 5,
+    "passed": 5,
+    "warnings": 0
+  }
+}

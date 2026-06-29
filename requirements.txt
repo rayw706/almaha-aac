@@ -1,0 +1,9 @@
+transformers
+torch
+pyttsx3
+gtts
+arabic-reshaper
+python-bidi
+pillow
+pandas
+pytest
